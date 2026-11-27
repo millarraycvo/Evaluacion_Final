@@ -1,0 +1,144 @@
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 460 1200 961"
+    width="1200"
+    height="961"
+    font-family="'Helvetica Neue', Arial, sans-serif"
+>
+    <title>¿Cómo hacer el intercambio?</title>
+    <style>
+        text {
+            fill: #14213d;
+        }
+        .m {
+            fill: #5b6478;
+        }
+        .w {
+            fill: #fff;
+        }
+        .h2 {
+            font-size: 30px;
+            font-weight: 800;
+        }
+        .h3 {
+            font-size: 20px;
+            font-weight: 700;
+        }
+        .p {
+            font-size: 17px;
+        }
+        .n {
+            font-size: 30px;
+            font-weight: 800;
+            text-anchor: middle;
+        }
+        .c {
+            fill: #3be34f;
+        }
+        .l {
+            stroke: #14213d;
+            stroke-width: 3;
+        }
+        .box {
+            fill: #fff;
+            transition: fill 0.25s;
+        }
+        .step:hover .box {
+            fill: #e6f9e8;
+        }
+    </style>
+
+    <rect x="0" y="460" width="1200" height="961" fill="#f6f2ea" />
+
+    <text x="60" y="505" class="h2">¿Cómo postular al intercambio?</text>
+    <line
+        x1="600"
+        y1="560"
+        x2="600"
+        y2="1263"
+        stroke="#14213d"
+        stroke-width="4"
+        stroke-dasharray="2 10"
+        stroke-linecap="round"
+    />
+
+    <!-- paso 1 -->
+    <g class="step">
+        <line class="l" x1="550" y1="634" x2="570" y2="634" />
+        <rect class="box" x="50" y="548" width="500" height="173" rx="14" />
+        <text x="74" y="586" class="h3">REQUISITOS</text>
+        <text x="74" y="618" class="p m">
+            <tspan x="74">Para poder postular tienes que ser estudiante regular de</tspan>
+            <tspan x="74" dy="23">Arquitectura, Diseño o Geografía, desde segundo año</tspan>
+            <tspan x="74" dy="23">en adelante, con un promedio mínimo de 4,5 y créditos</tspan>
+            <tspan x="74" dy="23">con posibilidad de convalidación.</tspan>
+        </text>
+        <circle class="c" cx="600" cy="634" r="30" />
+        <text x="600" y="645" class="n">1</text>
+    </g>
+
+    <!-- paso 2 -->
+    <g class="step">
+        <line class="l" x1="630" y1="783" x2="650" y2="783" />
+        <rect class="box" x="650" y="662" width="500" height="242" rx="14" />
+        <text x="674" y="700" class="h3">POSTULACIÓN</text>
+        <text x="674" y="732" class="p m">
+            <tspan x="674">Completar el formulario durante el periodo de</tspan>
+            <tspan x="674" dy="23">convocatoria que se abre una vez durante el semestre,</tspan>
+            <tspan x="674" dy="23">debes elegir hasta tres universidades por orden de</tspan>
+            <tspan x="674" dy="23">prioridad y proponer seis asignaturas para el primer</tspan>
+            <tspan x="674" dy="23">destino. Recuerda que se debe presentar una carta de</tspan>
+            <tspan x="674" dy="23">motivación y la documentación requerida, como</tspan>
+            <tspan x="674" dy="23">certificados de idioma y pasaporte.</tspan>
+        </text>
+        <circle class="c" cx="600" cy="783" r="30" />
+        <text x="600" y="794" class="n">2</text>
+    </g>
+
+    <!-- paso 3 -->
+    <g class="step">
+        <line class="l" x1="550" y1="943" x2="570" y2="943" />
+        <rect class="box" x="50" y="845" width="500" height="196" rx="14" />
+        <text x="74" y="883" class="h3">SELECCIÓN Y CUPO</text>
+        <text x="74" y="915" class="p m">
+            <tspan x="74">Se evalúan los antecedentes académicos y establece un</tspan>
+            <tspan x="74" dy="23">ranking según el rendimiento. Los resultados se</tspan>
+            <tspan x="74" dy="23">comunican por correo electrónico y, si se obtiene un</tspan>
+            <tspan x="74" dy="23">cupo, este debe aceptarse o rechazarse formalmente</tspan>
+            <tspan x="74" dy="23">dentro del plazo definido.</tspan>
+        </text>
+        <circle class="c" cx="600" cy="943" r="30" />
+        <text x="600" y="954" class="n">3</text>
+    </g>
+
+    <!-- paso 4 -->
+    <g class="step">
+        <line class="l" x1="630" y1="1114" x2="650" y2="1114" />
+        <rect class="box" x="650" y="1028" width="500" height="173" rx="14" />
+        <text x="674" y="1066" class="h3">ADJUDICACIÓN Y ADMISIÓN</text>
+        <text x="674" y="1098" class="p m">
+            <tspan x="674">Tras aceptar el cupo, se deben preparar los documentos</tspan>
+            <tspan x="674" dy="23">solicitados, incluyendo la declaración de aceptación y el</tspan>
+            <tspan x="674" dy="23">contrato de estudios provisorio, además de cumplir con</tspan>
+            <tspan x="674" dy="23">los requisitos de la universidad.</tspan>
+        </text>
+        <circle class="c" cx="600" cy="1114" r="30" />
+        <text x="600" y="1125" class="n">4</text>
+    </g>
+
+    <!-- paso 5 -->
+    <g class="step">
+        <line class="l" x1="550" y1="1263" x2="570" y2="1263" />
+        <rect class="box" x="50" y="1165" width="500" height="196" rx="14" />
+        <text x="74" y="1203" class="h3">PREPARAR Y REALIZAR EL INTERCAMBIO</text>
+        <text x="74" y="1235" class="p m">
+            <tspan x="74">Organizar la documentación migratoria, seguro, pasajes,</tspan>
+            <tspan x="74" dy="23">alojamiento, manutención y materiales necesarios para</tspan>
+            <tspan x="74" dy="23">la estadía. Durante el intercambio se cursan las</tspan>
+            <tspan x="74" dy="23">asignaturas acordadas y, al regresar, se solicita su</tspan>
+            <tspan x="74" dy="23">convalidación según el contrato de estudios autorizado.</tspan>
+        </text>
+        <circle class="c" cx="600" cy="1263" r="30" />
+        <text x="600" y="1274" class="n w">5</text>
+    </g>
+</svg>
